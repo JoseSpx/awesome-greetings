@@ -1,0 +1,34 @@
+{
+  "name": "awesome-greetings",
+  "version": "1.0.0",
+  "description": "awesome-greetings",
+  "keywords": [
+    "greetings",
+    "fun",
+    "awesome",
+    "friendly",
+    "polite",
+    "crazy",
+    "hello",
+    "hi"
+  ],
+  "homepage": "https://github.com/JoseSpx/awesome-greetings#readme",
+  "bugs": {
+    "url": "https://github.com/JoseSpx/awesome-greetings/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoseSpx/awesome-greetings.git"
+  },
+  "license": "MIT",
+  "author": "Jose Suarez",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index-test.js",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "4.1.0"
+  }
+}
